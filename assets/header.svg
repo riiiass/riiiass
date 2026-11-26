@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <style>
+      .title{font:700 56px 'Segoe UI',Poppins,Helvetica,Arial,sans-serif;fill:#fff;animation:fade 1.2s ease-out both}
+      .sub{font:500 24px 'Segoe UI',Poppins,Helvetica,Arial,sans-serif;fill:#fff;opacity:.92;animation:fade 1.2s .4s ease-out both}
+      .wave{animation:float 5s ease-in-out infinite alternate}
+      @keyframes fade{from{opacity:0}to{opacity:1}}
+      @keyframes float{from{transform:translateX(0)}to{transform:translateX(-150px)}}
+    </style>
+  </defs>
+  <g class="wave">
+    <path fill="url(#g)" d="M0 0 H1500 V190 C1425 215 1350 215 1275 190 S1125 175 1050 190 S900 215 825 190 S675 175 600 190 S450 215 375 190 S225 175 150 190 S0 215 0 190 Z"/>
+  </g>
+  <text x="600" y="100" text-anchor="middle" class="title">Hi, I'm Brena ✨</text>
+  <text x="600" y="145" text-anchor="middle" class="sub">Developer • UX &amp; UI Designer</text>
+</svg>

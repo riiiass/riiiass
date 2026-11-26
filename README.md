@@ -1,5 +1,5 @@
 <!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,100:ec4899&height=200&section=header&text=Hi,%20I'm%20Brena%20✨&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20UX%20%26%20UI%20Designer&descAlignY=58&descSize=18" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Hi, I'm Brena — Developer • UX & UI Designer" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -100,4 +100,4 @@ I live right where **design meets code** — I sketch the experience, polish the
 <p align="center"><i>Thanks for stopping by! Let's build something beautiful together 💜</i></p>
 
 <!-- Footer banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,100:a855f7&height=120&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" />
